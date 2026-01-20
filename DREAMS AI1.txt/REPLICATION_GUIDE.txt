@@ -1,0 +1,122 @@
+GUÍA DE REPLICACIÓN - DELIVERYLAB RD
+=====================================
+
+Esta guía te permitirá replicar completamente el proyecto DeliveryLab RD.
+
+PASO 1: CONFIGURACIÓN INICIAL
+------------------------------
+1. Asegúrate de tener instalado:
+   - Python 3.8+ (con pip)
+   - Node.js 16+ (con npm)
+   - Git (opcional)
+
+2. Clona o descomprime el proyecto en una carpeta local.
+
+PASO 2: CONFIGURAR EL BACKEND
+------------------------------
+1. Abre una terminal y navega a la carpeta del proyecto.
+
+2. Crea y activa un entorno virtual:
+   Windows:
+     python -m venv venv
+     venv\Scripts\activate
+   
+   Linux/Mac:
+     python3 -m venv venv
+     source venv/bin/activate
+
+3. Navega a la carpeta backend:
+   cd backend
+
+4. Instala las dependencias:
+   pip install -r requirements.txt
+
+5. Inicia el servidor backend:
+   python -m uvicorn app:app --reload
+
+   El backend estará corriendo en: http://localhost:8000
+
+PASO 3: CONFIGURAR EL FRONTEND
+-------------------------------
+1. Abre una NUEVA terminal (deja el backend corriendo).
+
+2. En la raíz del proyecto, instala las dependencias:
+   npm install
+
+3. Inicia el servidor de desarrollo:
+   npm run dev
+
+   El frontend estará disponible en: http://localhost:5173
+
+PASO 4: EJECUTAR UNA SIMULACIÓN
+--------------------------------
+1. Abre tu navegador y ve a: http://localhost:5173
+
+2. Navega a "Simulador de mercado" o "Guerra de precios"
+
+3. Ajusta los parámetros según desees (o usa los valores por defecto)
+
+4. Haz clic en "Ejecutar Simulación"
+
+5. Los resultados aparecerán en gráficos y KPIs
+
+PASO 5: OBTENER LOS OUTPUTS
+----------------------------
+1. Navega a la sección "Descargas"
+
+2. Descarga los archivos CSV:
+   - orders.csv: Historial de pedidos
+   - results.csv: Resultados de simulaciones
+
+3. Visualiza los gráficos PNG:
+   - market_share.png: Participación de mercado
+   - avg_price.png: Precio promedio
+   - avg_eta.png: Tiempo de entrega promedio
+   - welfare_proxy.png: Bienestar del consumidor
+
+Los archivos se encuentran en:
+- data/orders.csv
+- output/results.csv
+- output/*.png
+
+ESTRUCTURA DE ARCHIVOS
+----------------------
+DeliveryLabRD/
+├── backend/
+│   ├── app.py          # Aplicación FastAPI principal
+│   ├── model.py        # Modelo económico
+│   ├── schemas.py      # Esquemas Pydantic
+│   ├── storage.py      # Gestión de datos
+│   ├── config.py       # Configuración
+│   └── requirements.txt
+├── data/
+│   ├── seed_params.json
+│   └── orders.csv      # (se crea automáticamente)
+├── output/
+│   ├── results.csv     # (se crea después de simular)
+│   └── *.png           # (se crea después de simular)
+├── src/
+│   ├── pages/          # Páginas React
+│   ├── components/     # Componentes reutilizables
+│   └── ...
+└── REPLICATION_GUIDE.txt
+
+NOTAS IMPORTANTES
+-----------------
+- El backend debe estar corriendo antes de usar el frontend
+- Los gráficos se generan automáticamente después de cada simulación
+- Los parámetros por defecto están en data/seed_params.json
+- CORS está configurado para desarrollo local
+
+SOLUCIÓN DE PROBLEMAS
+---------------------
+- Si el backend no inicia: Verifica que Python 3.8+ esté instalado
+- Si el frontend no inicia: Verifica que Node.js 16+ esté instalado
+- Si hay errores de CORS: Asegúrate de que el backend esté en puerto 8000
+- Si no aparecen gráficos: Ejecuta una simulación primero
+
+CONTACTO
+--------
+Para preguntas sobre el modelo o la implementación, consulta:
+- backend/README.md para detalles técnicos del backend
+- DESIGN_REUSE_PLAN.md para información sobre el diseño UI

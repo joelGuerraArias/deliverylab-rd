@@ -1,0 +1,83 @@
+========================================
+  CÓMO INICIAR EL BACKEND - GUÍA SIMPLE
+========================================
+
+PASO 1: Abre la carpeta del proyecto
+-------------------------------------
+Navega hasta la carpeta donde está el proyecto DeliveryLab RD.
+
+PASO 2: Abre la carpeta "backend"
+----------------------------------
+Dentro del proyecto, encontrarás una carpeta llamada "backend".
+Ábrela haciendo doble clic.
+
+PASO 3: Ejecuta el script automático
+-------------------------------------
+Busca el archivo llamado "run_backend.bat" y haz DOBLE CLIC en él.
+
+El script hará todo automáticamente:
+  ✓ Verificará que Python esté instalado
+  ✓ Creará un entorno virtual (si no existe)
+  ✓ Instalará todas las dependencias necesarias
+  ✓ Iniciará el servidor
+
+PASO 4: Espera a que aparezca el mensaje
+-----------------------------------------
+Espera hasta que veas este mensaje en la ventana:
+
+  ========================================
+    Backend iniciado correctamente!
+  ========================================
+  
+  Servidor corriendo en: http://127.0.0.1:8000
+
+NO CIERRES esta ventana. Déjala abierta mientras uses la aplicación.
+
+PASO 5: Abre la aplicación web
+-------------------------------
+1. Abre tu navegador (Chrome, Firefox, Edge, etc.)
+2. Ve a: http://localhost:5173
+3. Si ya estaba abierto, presiona Ctrl+Shift+R para recargar
+
+¡Listo! Ahora deberías poder usar la aplicación sin errores.
+
+========================================
+  SOLUCIÓN DE PROBLEMAS
+========================================
+
+PROBLEMA: "Python no está instalado"
+SOLUCIÓN:
+  1. Ve a https://www.python.org/downloads/
+  2. Descarga Python 3.8 o superior
+  3. Durante la instalación, marca "Add Python to PATH"
+  4. Reinicia tu computadora
+  5. Vuelve a intentar el Paso 3
+
+PROBLEMA: "Puerto 8000 ya está en uso"
+SOLUCIÓN:
+  1. Cierra otras ventanas que puedan estar usando el puerto
+  2. O simplemente espera unos segundos y vuelve a intentar
+
+PROBLEMA: La ventana se cierra inmediatamente
+SOLUCIÓN:
+  1. Abre una terminal (cmd) en la carpeta backend
+  2. Ejecuta: run_backend.bat
+  3. Lee el mensaje de error que aparece
+  4. Sigue las instrucciones del error
+
+PROBLEMA: "No se pueden instalar las dependencias"
+SOLUCIÓN:
+  1. Asegúrate de tener conexión a internet
+  2. Intenta ejecutar el script de nuevo
+  3. Si persiste, contacta al soporte técnico
+
+========================================
+  ¿NECESITAS AYUDA?
+========================================
+
+Si después de seguir estos pasos aún tienes problemas:
+1. Lee el archivo backend/README.md para más detalles técnicos
+2. Verifica que Python esté correctamente instalado
+3. Asegúrate de tener conexión a internet
+
+========================================
